@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretvornik</title>
+
+    <link rel="stylesheet" href="/static/css/pretvornik.css">
+</head>
+<body>
+    <div id="firstdiv"></div>
+
+    <div id="seconddiv">
+    <h3>Online pretvornik</h3>
+    <br>
+
+    <form action="/calculate", method="post">
+        <input type="text" placeholder="Vnesi število kilometrov:", name="km">
+        <br><br>
+        <button type="submit">Izračunaj</button>
+    </form>
+    <br><br><br><br>
+    </div>
+
+    <div id="thirddiv">
+    {% if kilometres and miles %}
+    <p>{{kilometres}} kilometrov je {{miles}} milj.</p>
+    {% endif %}
+    </div>
+    
+    <div id="footer">
+        <p>Made by Kišobrančič Balončič</p>
+    </div>
+</body>
+</html>

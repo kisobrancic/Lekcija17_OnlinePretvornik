@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretvornik</title>
+
+    <link rel="stylesheet" href="/static/pretvornik.css">
+</head>
+<body>
+    
+    <h1>Online pretvornik</h1>
+
+    <p>Pozdravljen na online pretvorniku kilometrov v milje in milj v kilometre.</p>
+    <br><br>
+    <p>Naj ti pretvarjanje tekne!</p>
+
+    <form action="/calculate" method="post">
+
+        <textarea rows="5" cols="50" type="text" placeholder="Tukaj vnesi število kilometrov, ki jih želiš pretvoriti v milje" name="km"></textarea>
+        <br><br>
+        <button type="submit">Izračunaj</button>
+
+    </form>
+
+    {% if kilometers and miles %}
+    <p>{{kilometers}} kilometrov je {{miles}} milj.</p>
+    {% endif %}
+
+</body>
+</html>

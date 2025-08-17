@@ -1,0 +1,7 @@
+Kaj so piškotki? 
+Neka preprosta podatovna struktura, do 4KB podatkov - nek dolg string. 
+Shranjujemo podatke pod nek ključ - username: Domen
+v pikotke se ne shranjuje kakšnih občutljivih podatkov - podatki, ki niso pomembni, kritični, podatki, ki jih lahko vsak vidi. 
+> shranjeni so v brskalniku
+> uporabi vstopi na našo stran in naša stran shrnai te piškotke v brskalniku - uporabnik v naslendjem obisku dovoli strani 
+  uporabo tega piškotka od prej
